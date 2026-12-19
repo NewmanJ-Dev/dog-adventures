@@ -45,7 +45,6 @@ Nav
 */
 
 nav {
-  height: 175px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -183,7 +182,7 @@ Responsiveness
 }
 
 
-@media(max-width: 760px) {
+@media(max-width: 690px) {
   a {
     font-size: 16px;
   }
@@ -206,4 +205,28 @@ Responsiveness
   .section__img--wrapper {
     flex-direction: column;
   }
+
+  footer {
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width:350px) {
+  .logo__img {
+    width: 25px;
+  }
+
+  .footer__links {
+    padding: 12px;
+    a {
+      padding: 6px;
+    }
+  }
+
+
+  ul {
+    flex-direction: column;
+  }
+  
 }
