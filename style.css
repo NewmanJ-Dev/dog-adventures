@@ -60,7 +60,42 @@ nav {
   align-items: center;
 }
 
-.logo img {
+.logo__img {
   width: 250px;
   margin-top: 8px;
+}
+
+
+/* 
+
+  Footer
+
+
+*/
+
+footer {
+  background-color: greenyellow;
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  padding: 16px 20px;
+  margin-top: 10px;
+  p {
+    font-size: 14px;
+  }
+}
+
+.footer__links {
+  padding: 12px;
+}
+
+
+
+.footer__logo {
+  .logo__img {
+    width: 50px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
+  height: 45px;
 }
