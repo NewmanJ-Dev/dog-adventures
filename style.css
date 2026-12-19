@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap");
 
 /*  font-family: "Comic Relief", system-ui; */
-
+/* sets the default sizing, margin, fonts regaurdless of broser */
 * {
   padding: 0;
   margin: 0;
