@@ -141,6 +141,7 @@ footer {
   align-items: baseline;
   padding: 16px 20px;
   margin-top: 10px;
+  justify-content: space-between;
   p {
     font-size: 14px;
   }
@@ -202,15 +203,17 @@ Responsiveness
     font-size: 24px;
     letter-spacing: 2px;
   }
-  .section__img--wrapper {
-    flex-direction: column;
-  }
 
   footer {
     flex-direction: column;
   }
 }
 
+@media (max-width:540xp) {
+  .section__img--wrapper {
+    flex-direction: column;
+  }
+}
 
 @media (max-width:350px) {
   .logo__img {
